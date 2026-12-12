@@ -104,7 +104,15 @@
             margin-bottom: 20px;
         }
 
+        @media (max-width: 640px) {
+            .node-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
         .node {
+            min-width: 0;
+            overflow-wrap: anywhere;
             background: rgba(0, 100, 100, 0.2);
             border: 1px solid #00ffff;
             border-radius: 4px;
@@ -310,7 +318,8 @@
     <div class="container">
         <div class="header">
             <h1>📧 EMAIL THREAT DETECTION & RESPONSE PIPELINE</h1>
-            <p>5-Node Security Orchestration • Real-Time Classification • Escalation & Compliance Routing</p>
+            <p>5-Node Pipeline Simulation • Scripted Scenarios • Escalation & Compliance Routing</p>
+            <div style="margin-top: 8px; font-size: 10px; color: #ffaa00;">SIMULATION: the three emails are scripted. DKIM/SPF results and confidence scores are fixed values, not computed from real email or a model.</div>
             <div style="margin-top: 10px; font-size: 9px; color: #00aa00;">Built by Ramon Cortez • AI Architect</div>
         </div>
 
