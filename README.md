@@ -33,6 +33,4 @@ Built by **Ramon Cortez**
 MIT
 
 ---
-
-[Live Demo](https://
-email-threat-v2.netlify.app)
+[Live Demo](https://email-threat-v2.netlify.app)
